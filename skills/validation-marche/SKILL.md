@@ -7,7 +7,7 @@ description: Vérifie qu'une idée de produit, de service ou d'offre répond à 
 
 But : trier une idée avant de dépenser. Tu prépares et tu dépouilles ; seul Antoine parle à de vraies personnes. Une simulation n'est jamais une preuve : elle sert à trouver des objections, pas à prédire des ventes.
 
-Documents : `docs/CLIENT.md` (besoin et preuves), `docs/EXPERIENCES.md` (expériences et verdicts), `docs/OFFRE.md` (offre et prix).
+Documents : `docs/client.md` (besoin et preuves), `docs/experiences.md` (expériences et verdicts), `docs/offre.md` (offre et prix).
 
 ## Étape 1 — Le besoin
 
@@ -22,7 +22,7 @@ Prépare un guide de cinq entretiens. Règles des questions :
 - Chercher ce qu'ils ont déjà payé, bricolé ou essayé pour régler le problème.
 - Ne présenter l'idée qu'à la fin, s'il reste du temps.
 
-Un compliment ne compte pas. Compte un engagement : un acompte, une précommande, un pilote daté, une mise en relation. Passe la phase en « en attente de preuve » jusqu'au retour d'Antoine, puis range chaque entretien dans `CLIENT.md` : qui, fait observé, engagement obtenu ou non.
+Un compliment ne compte pas. Compte un engagement : un acompte, une précommande, un pilote daté, une mise en relation. Passe la phase en « en attente de preuve » jusqu'au retour d'Antoine, puis range chaque entretien dans `docs/client.md` : qui, fait observé, engagement obtenu ou non.
 
 ## Étape 3 — Le panel de faux clients
 
@@ -57,7 +57,7 @@ Choisis l'expérience la moins chère qui peut tuer l'idée :
 - **Façade** : l'écran existe, le travail derrière est fait à la main.
 - **Pilote** : un premier client s'engage par écrit, avec une date et un prix.
 
-Fixe le seuil de réussite **avant** de lancer (« 3 précommandes sur 30 contacts en deux semaines ») et note-le dans `EXPERIENCES.md` : hypothèse, mesure, règle de décision. Après coup, on lit le résultat contre ce seuil, sans le déplacer.
+Fixe le seuil de réussite **avant** de lancer (« 3 précommandes sur 30 contacts en deux semaines ») et note-le dans `docs/experiences.md` : hypothèse, mesure, règle de décision. Après coup, on lit le résultat contre ce seuil, sans le déplacer.
 
 ## Étape 6 — Le verdict
 

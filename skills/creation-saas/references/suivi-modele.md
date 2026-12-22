@@ -9,16 +9,16 @@ Dernière mise à jour : <date>
 
 | Phase | Statut | Document | Note |
 | --- | --- | --- | --- |
-| 1. Cadrage | à faire | docs/PRODUIT.md, docs/GLOSSAIRE.md | |
-| 2. Validation (bloquante) | à faire | docs/CLIENT.md, docs/EXPERIENCES.md, docs/OFFRE.md | |
-| 3. Marque | à faire | docs/POSITIONNEMENT.md | |
-| 4. Architecture (bloquante) | à faire | docs/ARCHITECTURE.md, docs/decisions/ | |
-| 5. Juridique | à faire | docs/JURIDIQUE.md | |
+| 1. Cadrage | à faire | PRODUCT.md, docs/glossaire.md | |
+| 2. Validation (bloquante) | à faire | docs/client.md, docs/experiences.md, docs/offre.md | |
+| 3. Marque | à faire | docs/positionnement.md | |
+| 4. Architecture (bloquante) | à faire | docs/architecture.md, docs/decisions/ | |
+| 5. Juridique | à faire | docs/juridique.md | |
 | 6. Design | à faire | DESIGN.md | |
 | 7. Socle | à faire | docs/handoff.md | |
-| 8. Modules | à faire | docs/features/ | |
-| 9. Lancement | à faire | docs/LANCEMENT.md | |
-| 10. Mesure | à faire | docs/MESURES.md | |
+| 8. Modules | à faire | docs/modules/, docs/features/ | |
+| 9. Lancement | à faire | docs/lancement.md | |
+| 10. Mesure | à faire | docs/mesures.md | |
 
 Statuts : à faire · en cours · en attente de preuve · fait · reportée : raison · passée : raison
 
@@ -43,7 +43,8 @@ Statuts : à faire · en cours · en attente de preuve · fait · reportée : ra
 - [ ]
 
 ## Repères
-- Repo :
+- Repo (créé depuis le kit) :
+- Stack retenue :
 - Linear (équipe) :
 - Production :
 - Base de données :

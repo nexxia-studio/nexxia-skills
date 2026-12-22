@@ -26,15 +26,15 @@ Si la demande ne dit pas clairement ces trois choses, pose-les en une fois :
 | Nouveau SaaS ou nouvelle app, de l'idée au lancement | `creation-saas` (parcours) |
 | Une idée, un plan ou une feature encore flous | `cadrage` |
 | Savoir si des gens paieraient, à quel prix | `validation-marche` |
-| Passer d'une discussion à une spec puis à des tickets Linear | `spec-et-tickets` |
+| Découper un module cadré en features et en tickets Linear | `decoupage-en-features` |
 | Chantier trop gros pour une session, plein d'inconnues | `carte-de-decisions` |
 
 ### Skills du kit, dans chaque repo (`nexxia-claude-kit`)
 
 | Situation | Skill ou commande |
 | --- | --- |
-| Brief d'un client de l'agence | `/brief-client` |
-| Construire une feature dans un repo | `/feature`, puis `/qa`, puis `/handoff` |
+| Nouveau site vitrine d'un client de l'agence | `/brief-client`, puis `/feature home` |
+| Construire une feature dans un repo (spec, plan, code) | `/feature`, puis `/qa`, puis `/handoff` |
 | Noter une décision d'architecture | `/decision` |
 | Charte et qualité visuelle | `nexxia-design` (avec Impeccable) |
 | SEO et GEO d'un site, audit | `nexxia-seo`, `seo-audit` |
@@ -57,6 +57,8 @@ Si aucun skill ne couvre la demande, dis-le, traite-la normalement, et propose �
 ## 3. Règles d'aiguillage
 
 - Un parcours appelle des sous-skills, jamais un autre parcours.
+- Trois niveaux, un seul responsable chacun : le module se découpe avec `decoupage-en-features`, la spec et le plan d'une feature s'écrivent avec `/feature`, les tâches s'exécutent par les agents du kit. Personne d'autre n'écrit de spec.
+- Un nouveau projet a son repo, créé depuis le kit, dès le cadrage.
 - Cadrer et décider se fait dans claude.ai ; construire se fait dans Claude Code, dans le repo, avec le kit. Une session Claude Code = une feature.
 - Tout ce qui se décide sur un projet va dans Linear, dans l'équipe de ce projet.
 - Toute action qui touche d'autres personnes ou ne s'annule pas (envoi, publication, fusion dans `main`, migration en production, paiement) attend le « oui » explicite d'Antoine sur cette action précise.

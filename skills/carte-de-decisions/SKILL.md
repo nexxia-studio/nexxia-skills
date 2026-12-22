@@ -7,11 +7,11 @@ description: Planifie un chantier trop gros ou trop flou pour une seule session 
 
 Une idée arrive, trop grosse pour une session et pleine d'inconnues. On ne fonce pas vers le but : on trace la route. La carte liste les **décisions** à prendre ; on en résout une par session, jusqu'à ce qu'il ne reste rien à décider avant de construire.
 
-Si tout tient dans une session et qu'aucune inconnue ne bloque, il ne faut pas de carte : dis-le et propose `cadrage` puis `spec-et-tickets`.
+Si tout tient dans une session et qu'aucune inconnue ne bloque, il ne faut pas de carte : dis-le et propose `cadrage` puis `decoupage-en-features`.
 
 ## On planifie, on ne construit pas
 
-Chaque ticket de la carte résout une question. L'envie de « juste le faire » est le signe qu'on est au bord de la carte : il est temps de passer la main à `spec-et-tickets`.
+Chaque ticket de la carte résout une question. L'envie de « juste le faire » est le signe qu'on est au bord de la carte : il est temps de passer la main à `decoupage-en-features`.
 
 ## Où vit la carte
 
@@ -81,4 +81,4 @@ Ne jamais résoudre plus d'une décision par session, sauf les recherches.
 
 ## Fin de la carte
 
-Plus de ticket ouvert, « Pas encore précisé » vide : la route est claire. Résume les décisions en une page et passe à `spec-et-tickets`.
+Plus de ticket ouvert, « Pas encore précisé » vide : la route est claire. Résume les décisions en une page et passe à `decoupage-en-features`.

@@ -43,17 +43,21 @@ Ne demande jamais à Antoine ce que tu peux trouver seul : état du code, conten
 
 ## Le glossaire du projet
 
-Au fil des tours, relève les mots du métier et fixe un seul mot par chose. Écris-les dans `docs/GLOSSAIRE.md` : terme, définition en une ligne, mots à ne pas employer à la place. Utilise ensuite ces mots partout : dans les specs, les tickets, les noms de tables et de fonctions. Un vocabulaire partagé raccourcit toutes les conversations suivantes.
+Au fil des tours, relève les mots du métier et fixe un seul mot par chose. Écris-les dans `docs/glossaire.md` : terme, définition en une ligne, mots à ne pas employer à la place. Utilise ensuite ces mots partout : dans les specs, les tickets, les noms de tables et de fonctions. Un vocabulaire partagé raccourcit toutes les conversations suivantes.
 
 ## Fin du cadrage
 
 Le cadrage est fini quand la frontière est vide : chaque branche vue, chaque fait vérifié, rien de supposé en silence. Rends alors :
 
-1. Un résumé d'une page (`docs/PRODUIT.md` pour un produit, ou la section « Cadrage » de la spec pour une feature) : problème, utilisateur, version minimale, hors périmètre, décisions prises.
+1. Un résumé d'une page (`PRODUCT.md` à la racine du repo pour un produit, `docs/modules/<module>.md` pour un module) : problème, utilisateur, version minimale, hors périmètre, décisions prises.
 2. Le glossaire à jour.
 3. Les questions restées ouvertes, s'il en reste, avec qui doit y répondre.
 
 N'enchaîne sur rien tant qu'Antoine n'a pas confirmé que le résumé est juste.
+
+## Où ce skill s'arrête
+
+Ce cadrage se fait en amont, dans claude.ai, pour un produit, un module ou une décision. Dans un repo, la commande `/feature` du kit mène son propre questionnement pour écrire la spec d'une feature : ne refais pas ce travail ici, et donne-lui le résultat du cadrage pour qu'elle ne repose pas les questions déjà tranchées.
 
 ## À ne pas faire
 
