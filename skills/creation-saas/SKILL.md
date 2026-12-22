@@ -72,7 +72,7 @@ Si le chantier est trop flou pour être découpé en phases, passe d'abord par `
 ### 4. Architecture — BLOQUANTE
 **Méthode minimale :** lister les objets du domaine avec les mots du glossaire, décider de l'isolation entre comptes dès le premier jour, écrire une décision par choix difficile à défaire.
 **À décider :** modèle de données, règles d'accès par compte, authentification, hébergement, paiement, ce qui tourne hors de Vercel.
-**Stack :** à choisir ici parmi les profils du kit, avec Antoine, puis à écrire dans le `CLAUDE.md` du repo. Ne suppose pas une stack par défaut. Quel que soit le choix : hébergement en Europe, montants en centimes, environnements production, test et previews par branche, suivi d'erreurs.
+**Stack :** à choisir ici, au cas par cas, puis à écrire dans le `CLAUDE.md` du repo et dans `docs/decisions/`. Point de départ : React + Supabase, la préférence d'Antoine. On s'en écarte (Next.js, Drizzle, Neon ou autre) seulement si le produit le demande, et on écrit pourquoi : rendu serveur, tâches planifiées, connecteur ou API publique, logique serveur lourde. Propose le choix avec la raison, Antoine tranche. Quel que soit le choix : hébergement en Europe, montants en centimes, environnements production, test et previews par branche, suivi d'erreurs.
 **Fini quand :** `docs/architecture.md` nomme les objets, les frontières et les services, et qu'un compte ne peut ni lire ni modifier les données d'un autre, par construction.
 
 ### 5. Juridique

@@ -57,3 +57,4 @@ Idées reprises et réécrites, aucun texte copié :
 
 - 2026-12-22 — v0.1 : première vague, six skills.
 - 2026-12-22 — v0.2 : alignement sur le kit après lecture de son `CLAUDE.md`, de `/feature` et de `/brief-client`. `spec-et-tickets` devient `decoupage-en-features` (la spec d'une feature reste à `/feature`). Noms de documents du kit. Repo créé depuis le kit dès la phase 1. Stack choisie en phase 4, plus de stack par défaut.
+- 2026-12-22 — v0.2.1 : stack au cas par cas avec React + Supabase comme point de départ ; `/feature` reçoit l'identifiant du ticket.

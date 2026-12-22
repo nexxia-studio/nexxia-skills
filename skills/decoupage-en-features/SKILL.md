@@ -103,4 +103,4 @@ Sans accès à Linear, écris la liste dans la fiche du module, section « Featu
 
 - Le lien de la fiche du module.
 - La liste des features avec leurs dépendances, et lesquelles peuvent démarrer maintenant.
-- La ligne à coller dans Claude Code pour la première : `/feature <nom> "<une phrase>"`, avec le rappel de lui donner le ticket Linear pour qu'il ne repose pas les questions déjà tranchées.
+- La ligne à coller dans Claude Code pour la première : `/feature <nom> <identifiant du ticket Linear>`. `/feature` lit le ticket et la fiche du module avant de questionner, et ne redemande pas ce qui y est tranché. Un ticket complet coûte donc moins de tokens : mets-y les critères d'acceptation et les décisions.
