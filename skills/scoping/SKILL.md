@@ -1,5 +1,5 @@
 ---
-name: cadrage
+name: scoping
 description: Interroge Antoine par tours jusqu'à ce qu'un plan, une idée ou une feature ne contienne plus rien de supposé, puis écrit la page de cadrage et le glossaire du projet. À utiliser avant de construire quoi que ce soit, quand une demande est floue, ou quand Antoine dit « cadre-moi ça », « pose-moi les questions », « challenge mon plan », « grill me ».
 ---
 
@@ -43,7 +43,7 @@ Ne demande jamais à Antoine ce que tu peux trouver seul : état du code, conten
 
 ## Le glossaire du projet
 
-Au fil des tours, relève les mots du métier et fixe un seul mot par chose. Écris-les dans `docs/glossaire.md` : terme, définition en une ligne, mots à ne pas employer à la place. Utilise ensuite ces mots partout : dans les specs, les tickets, les noms de tables et de fonctions. Un vocabulaire partagé raccourcit toutes les conversations suivantes.
+Au fil des tours, relève les mots du métier et fixe un seul mot par chose. Écris-les dans `docs/glossary.md` : terme, définition en une ligne, mots à ne pas employer à la place. Utilise ensuite ces mots partout : dans les specs, les tickets, les noms de tables et de fonctions. Un vocabulaire partagé raccourcit toutes les conversations suivantes.
 
 ## Fin du cadrage
 

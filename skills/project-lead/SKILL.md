@@ -1,5 +1,5 @@
 ---
-name: chef-de-projet
+name: project-lead
 description: Aiguilleur des skills Nexxia d'Antoine. À utiliser quand il démarre un projet ou une tâche sans savoir quel skill prendre, demande « par où je commence », « quel skill pour ça », « on lance un nouveau projet », veut adopter ou installer un skill tiers trouvé sur GitHub ou en vidéo, ou veut améliorer un skill maison à partir de la veille. Oriente, vérifie la sécurité, tient le registre ; n'exécute pas le travail lui-même.
 ---
 
@@ -23,11 +23,11 @@ Si la demande ne dit pas clairement ces trois choses, pose-les en une fois :
 
 | Situation | Skill |
 | --- | --- |
-| Nouveau SaaS ou nouvelle app, de l'idée au lancement | `creation-saas` (parcours) |
-| Une idée, un plan ou une feature encore flous | `cadrage` |
-| Savoir si des gens paieraient, à quel prix | `validation-marche` |
-| Découper un module cadré en features et en tickets Linear | `decoupage-en-features` |
-| Chantier trop gros pour une session, plein d'inconnues | `carte-de-decisions` |
+| Nouveau SaaS ou nouvelle app, de l'idée au lancement | `saas-builder` (parcours) |
+| Une idée, un plan ou une feature encore flous | `scoping` |
+| Savoir si des gens paieraient, à quel prix | `market-validation` |
+| Découper un module cadré en features et en tickets Linear | `feature-breakdown` |
+| Chantier trop gros pour une session, plein d'inconnues | `decision-map` |
 
 ### Skills du kit, dans chaque repo (`nexxia-claude-kit`)
 
@@ -57,7 +57,7 @@ Si aucun skill ne couvre la demande, dis-le, traite-la normalement, et propose �
 ## 3. Règles d'aiguillage
 
 - Un parcours appelle des sous-skills, jamais un autre parcours.
-- Trois niveaux, un seul responsable chacun : le module se découpe avec `decoupage-en-features`, la spec et le plan d'une feature s'écrivent avec `/feature`, les tâches s'exécutent par les agents du kit. Personne d'autre n'écrit de spec.
+- Trois niveaux, un seul responsable chacun : le module se découpe avec `feature-breakdown`, la spec et le plan d'une feature s'écrivent avec `/feature`, les tâches s'exécutent par les agents du kit. Personne d'autre n'écrit de spec.
 - Un nouveau projet a son repo, créé depuis le kit, dès le cadrage.
 - Cadrer et décider se fait dans claude.ai ; construire se fait dans Claude Code, dans le repo, avec le kit. Une session Claude Code = une feature.
 - Tout ce qui se décide sur un projet va dans Linear, dans l'équipe de ce projet.

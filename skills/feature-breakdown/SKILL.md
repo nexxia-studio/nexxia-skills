@@ -1,5 +1,5 @@
 ---
-name: decoupage-en-features
+name: feature-breakdown
 description: Découpe un module ou un produit cadré en features, chacune étant une tranche verticale avec ses dépendances, et les publie comme tickets Linear prêts pour la commande /feature du kit. À utiliser quand Antoine dit « découpe ce module », « par quoi on commence », « prépare les tickets », « mets ça dans Linear », après un cadrage ou une carte de décisions. N'écrit pas la spec d'une feature : c'est /feature qui le fait, dans le repo.
 ---
 
@@ -17,11 +17,11 @@ Répartition, à ne pas brouiller :
 
 Tu n'écris jamais `spec.md` ni `plan.md`. `/feature` les écrit après que l'agent `explorer` a lu le code, et son gabarit de spec alimente `/qa`.
 
-Tu ne réinterroges pas Antoine sur le fond. S'il manque une décision, tu la listes et tu renvoies vers `cadrage` ou `carte-de-decisions`.
+Tu ne réinterroges pas Antoine sur le fond. S'il manque une décision, tu la listes et tu renvoies vers `scoping` ou `decision-map`.
 
 ## Avant de commencer
 
-Lis ce qui existe : `PRODUCT.md`, `docs/glossaire.md`, `docs/architecture.md`, `docs/decisions/`, `docs/handoff.md`, et les tickets Linear ouverts de l'équipe du projet. Emploie les mots du glossaire.
+Lis ce qui existe : `PRODUCT.md`, `docs/glossary.md`, `docs/architecture.md`, `docs/decisions/`, `docs/handoff.md`, et les tickets Linear ouverts de l'équipe du projet. Emploie les mots du glossaire.
 
 ## Étape 1 — La fiche du module
 

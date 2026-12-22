@@ -1,5 +1,5 @@
 ---
-name: creation-saas
+name: saas-builder
 description: Parcours guidé pour créer un SaaS ou une app Nexxia, de l'idée brute au lancement, phase par phase, avec des agents et un fichier de suivi qui permet de reprendre d'une session à l'autre. À utiliser quand Antoine dit « nouveau SaaS », « nouvelle app », « on lance un projet », « je veux créer un logiciel pour… », ou veut reprendre un parcours en cours. Ne pas utiliser pour une feature isolée dans un repo existant (commande /feature du kit) ni pour un site vitrine.
 ---
 
@@ -11,9 +11,9 @@ Principe : décider tôt ce qui coûte cher à défaire (le client visé, le mod
 
 ## Règles de conduite
 
-1. **Reprendre avant de recommencer.** Lis d'abord `docs/parcours.md`. S'il existe, résume l'état en 3 à 5 lignes et demande par quelle phase reprendre. Un parcours qui a un fichier de suivi ne se relance jamais de zéro.
+1. **Reprendre avant de recommencer.** Lis d'abord `docs/journey.md`. S'il existe, résume l'état en 3 à 5 lignes et demande par quelle phase reprendre. Un parcours qui a un fichier de suivi ne se relance jamais de zéro.
 2. **Le repo d'abord.** Le parcours vit dans le repo du projet, créé depuis le kit `nexxia-claude-kit` dès la phase 1, avant toute ligne de code : tous les documents ont ainsi un seul endroit. C'est Antoine qui crée le repo (Claude n'en a pas le droit) ; demande-le-lui s'il n'existe pas.
-3. **Questions d'entrée, au premier passage seulement.** Pas de fichier de suivi : pose les questions d'entrée, puis crée `docs/parcours.md` depuis `references/suivi-modele.md`, chaque phase avec un statut.
+3. **Questions d'entrée, au premier passage seulement.** Pas de fichier de suivi : pose les questions d'entrée, puis crée `docs/journey.md` depuis `references/journey-template.md`, chaque phase avec un statut.
 4. **Entrée de phase.** Annonce ce que fait la phase, la décision qu'elle force, le document produit et l'effort. Propose : continuer, passer, reporter. Une phase marquée BLOQUANTE se reporte mais ne se passe jamais.
 5. **Appel du skill.** Utilise le skill nommé par la phase. S'il n'est pas disponible, dis-le et déroule la « méthode minimale » de la phase.
 6. **Décisions.** Chaque décision est posée à Antoine avec des options concrètes et ta recommandation, puis notée dans le suivi. Une décision prise en silence est un défaut.
@@ -40,18 +40,18 @@ Raccourcis : idée déjà validée par un client qui paie ou s'est engagé → l
 
 | Phase | Skill | Question tranchée | Document |
 | --- | --- | --- | --- |
-| 1. Cadrage | `cadrage` | Que construit-on, pour qui, et que laisse-t-on de côté ? | `PRODUCT.md`, `docs/glossaire.md` |
-| 2. Validation — BLOQUANTE | `validation-marche` | Des gens paieraient-ils, et combien ? | `docs/client.md`, `docs/experiences.md`, `docs/offre.md` |
-| 3. Marque | `brand-strategist-saas` | Comment ça s'appelle et comment ça se présente en 30 secondes ? | `docs/positionnement.md` |
+| 1. Cadrage | `scoping` | Que construit-on, pour qui, et que laisse-t-on de côté ? | `PRODUCT.md`, `docs/glossary.md` |
+| 2. Validation — BLOQUANTE | `market-validation` | Des gens paieraient-ils, et combien ? | `docs/customer.md`, `docs/experiments.md`, `docs/offer.md` |
+| 3. Marque | `brand-strategist-saas` | Comment ça s'appelle et comment ça se présente en 30 secondes ? | `docs/positioning.md` |
 | 4. Architecture — BLOQUANTE | `gymbook-db-architect`, `/decision` | Quel modèle de données, quelle isolation des comptes, quels services ? | `docs/architecture.md`, `docs/decisions/` |
-| 5. Juridique | `viniz-legal-saas` | Que faut-il avant d'encaisser le premier euro ? | `docs/juridique.md` |
+| 5. Juridique | `viniz-legal-saas` | Que faut-il avant d'encaisser le premier euro ? | `docs/legal.md` |
 | 6. Design | `nexxia-design` | Quelle charte, validée sur un vrai écran ? | `DESIGN.md` |
-| 7. Socle | `decoupage-en-features`, `/feature` | Le squelette tourne-t-il en production ? | `docs/modules/socle.md`, `docs/handoff.md` |
-| 8. Modules | `decoupage-en-features`, `/feature`, `/qa`, `/handoff` | Quel module ensuite, et est-il fini ? | `docs/modules/<module>.md`, `docs/features/<nom>/` |
-| 9. Lancement | sous-skills SEO / GEO, prospection, contenu | Comment les premiers clients arrivent-ils ? | `docs/lancement.md` |
-| 10. Mesure | — | Que disent l'usage et les retours, que fait-on ensuite ? | `docs/mesures.md` |
+| 7. Socle | `feature-breakdown`, `/feature` | Le squelette tourne-t-il en production ? | `docs/modules/socle.md`, `docs/handoff.md` |
+| 8. Modules | `feature-breakdown`, `/feature`, `/qa`, `/handoff` | Quel module ensuite, et est-il fini ? | `docs/modules/<module>.md`, `docs/features/<nom>/` |
+| 9. Lancement | sous-skills SEO / GEO, prospection, contenu | Comment les premiers clients arrivent-ils ? | `docs/launch.md` |
+| 10. Mesure | — | Que disent l'usage et les retours, que fait-on ensuite ? | `docs/metrics.md` |
 
-Si le chantier est trop flou pour être découpé en phases, passe d'abord par `carte-de-decisions`.
+Si le chantier est trop flou pour être découpé en phases, passe d'abord par `decision-map`.
 
 ## Les phases
 
@@ -88,7 +88,7 @@ Si le chantier est trop flou pour être découpé en phases, passe d'abord par `
 **Fini quand :** Antoine se connecte en production et que le test d'isolation entre deux comptes passe.
 
 ### 8. Modules
-Boucle par module : `decoupage-en-features` (fiche du module et tickets Linear, dans claude.ai) → pour chaque ticket, `/feature <nom>` dans le repo, qui écrit la spec et le plan → exécution par les agents → `/qa` → essai par Antoine sur la preview → fusion sur accord → `/handoff`. Une session Claude Code par feature. La spec d'une feature est toujours celle de `/feature` : ce parcours n'en écrit pas.
+Boucle par module : `feature-breakdown` (fiche du module et tickets Linear, dans claude.ai) → pour chaque ticket, `/feature <nom>` dans le repo, qui écrit la spec et le plan → exécution par les agents → `/qa` → essai par Antoine sur la preview → fusion sur accord → `/handoff`. Une session Claude Code par feature. La spec d'une feature est toujours celle de `/feature` : ce parcours n'en écrit pas.
 
 ### 9. Lancement
 **À décider :** canal principal, offre de lancement, premier segment visé.
@@ -117,6 +117,6 @@ Dans Claude Code, le kit répartit le travail : exploration et prise de notes su
 - [ ] `docs/architecture.md` et les décisions couvrent données, accès et services.
 - [ ] Le socle est en production et le test d'isolation passe.
 - [ ] Au moins un module est livré et utilisé.
-- [ ] `docs/lancement.md` a un plan daté.
+- [ ] `docs/launch.md` a un plan daté.
 
 Ferme le suivi : chaque phase « fait » ou « passée : raison », les prochaines actions reportées dans Linear.

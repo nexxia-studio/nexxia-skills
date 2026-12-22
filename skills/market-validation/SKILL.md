@@ -1,17 +1,17 @@
 ---
-name: validation-marche
-description: Vérifie qu'une idée de produit, de service ou d'offre répond à un vrai besoin et à quel prix, avant d'y mettre du temps ou de l'argent. Besoin client, guide d'entretien, panel de faux clients, prix, plus petite expérience réelle. À utiliser quand Antoine demande « est-ce que ça se vendrait », « teste mon idée », « quel prix », « simule des clients », ou en phase 2 du parcours creation-saas. Vaut aussi pour une offre Nexxia Studio ou un produit HElo.
+name: market-validation
+description: Vérifie qu'une idée de produit, de service ou d'offre répond à un vrai besoin et à quel prix, avant d'y mettre du temps ou de l'argent. Besoin client, guide d'entretien, panel de faux clients, prix, plus petite expérience réelle. À utiliser quand Antoine demande « est-ce que ça se vendrait », « teste mon idée », « quel prix », « simule des clients », ou en phase 2 du parcours saas-builder. Vaut aussi pour une offre Nexxia Studio ou un produit HElo.
 ---
 
 # Validation du marché
 
 But : trier une idée avant de dépenser. Tu prépares et tu dépouilles ; seul Antoine parle à de vraies personnes. Une simulation n'est jamais une preuve : elle sert à trouver des objections, pas à prédire des ventes.
 
-Documents : `docs/client.md` (besoin et preuves), `docs/experiences.md` (expériences et verdicts), `docs/offre.md` (offre et prix).
+Documents : `docs/customer.md` (besoin et preuves), `docs/experiments.md` (expériences et verdicts), `docs/offer.md` (offre et prix).
 
 ## Étape 1 — Le besoin
 
-Écris une phrase : « Quand <situation>, <qui> veut <progrès>, pour <résultat>. » Ajoute ce que la personne fait aujourd'hui à la place (un concurrent, un tableur, rien) : c'est ça, la vraie concurrence. Si la phrase ne tient pas, retourne au skill `cadrage`.
+Écris une phrase : « Quand <situation>, <qui> veut <progrès>, pour <résultat>. » Ajoute ce que la personne fait aujourd'hui à la place (un concurrent, un tableur, rien) : c'est ça, la vraie concurrence. Si la phrase ne tient pas, retourne au skill `scoping`.
 
 ## Étape 2 — Les entretiens (Antoine les mène)
 
@@ -22,7 +22,7 @@ Prépare un guide de cinq entretiens. Règles des questions :
 - Chercher ce qu'ils ont déjà payé, bricolé ou essayé pour régler le problème.
 - Ne présenter l'idée qu'à la fin, s'il reste du temps.
 
-Un compliment ne compte pas. Compte un engagement : un acompte, une précommande, un pilote daté, une mise en relation. Passe la phase en « en attente de preuve » jusqu'au retour d'Antoine, puis range chaque entretien dans `docs/client.md` : qui, fait observé, engagement obtenu ou non.
+Un compliment ne compte pas. Compte un engagement : un acompte, une précommande, un pilote daté, une mise en relation. Passe la phase en « en attente de preuve » jusqu'au retour d'Antoine, puis range chaque entretien dans `docs/customer.md` : qui, fait observé, engagement obtenu ou non.
 
 ## Étape 3 — Le panel de faux clients
 
@@ -57,7 +57,7 @@ Choisis l'expérience la moins chère qui peut tuer l'idée :
 - **Façade** : l'écran existe, le travail derrière est fait à la main.
 - **Pilote** : un premier client s'engage par écrit, avec une date et un prix.
 
-Fixe le seuil de réussite **avant** de lancer (« 3 précommandes sur 30 contacts en deux semaines ») et note-le dans `docs/experiences.md` : hypothèse, mesure, règle de décision. Après coup, on lit le résultat contre ce seuil, sans le déplacer.
+Fixe le seuil de réussite **avant** de lancer (« 3 précommandes sur 30 contacts en deux semaines ») et note-le dans `docs/experiments.md` : hypothèse, mesure, règle de décision. Après coup, on lit le résultat contre ce seuil, sans le déplacer.
 
 ## Étape 6 — Le verdict
 

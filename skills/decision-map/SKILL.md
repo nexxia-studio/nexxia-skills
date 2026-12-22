@@ -1,5 +1,5 @@
 ---
-name: carte-de-decisions
+name: decision-map
 description: Planifie un chantier trop gros ou trop flou pour une seule session sous forme d'une carte de décisions à prendre, résolues une par une jusqu'à ce que la route soit claire. À utiliser quand Antoine dit « c'est un gros chantier », « je ne sais pas par où commencer », « il y a trop d'inconnues », pour une migration, une refonte, un nouveau module complexe, ou pour reprendre une carte existante. Sert à décider, pas à construire.
 ---
 
@@ -7,15 +7,15 @@ description: Planifie un chantier trop gros ou trop flou pour une seule session 
 
 Une idée arrive, trop grosse pour une session et pleine d'inconnues. On ne fonce pas vers le but : on trace la route. La carte liste les **décisions** à prendre ; on en résout une par session, jusqu'à ce qu'il ne reste rien à décider avant de construire.
 
-Si tout tient dans une session et qu'aucune inconnue ne bloque, il ne faut pas de carte : dis-le et propose `cadrage` puis `decoupage-en-features`.
+Si tout tient dans une session et qu'aucune inconnue ne bloque, il ne faut pas de carte : dis-le et propose `scoping` puis `feature-breakdown`.
 
 ## On planifie, on ne construit pas
 
-Chaque ticket de la carte résout une question. L'envie de « juste le faire » est le signe qu'on est au bord de la carte : il est temps de passer la main à `decoupage-en-features`.
+Chaque ticket de la carte résout une question. L'envie de « juste le faire » est le signe qu'on est au bord de la carte : il est temps de passer la main à `feature-breakdown`.
 
 ## Où vit la carte
 
-Un ticket parent dans Linear, dans l'équipe du projet, intitulé « Carte — <destination> ». Chaque décision est un sous-ticket, avec les relations « bloque / bloqué par » de Linear. Sans accès à Linear : `docs/cartes/<nom>/CARTE.md` et un fichier par décision.
+Un ticket parent dans Linear, dans l'équipe du projet, intitulé « Carte — <destination> ». Chaque décision est un sous-ticket, avec les relations « bloque / bloqué par » de Linear. Sans accès à Linear : `docs/maps/<nom>/MAP.md` et un fichier par décision.
 
 La carte est un index, pas un entrepôt : une décision vit dans son ticket, la carte n'en garde qu'une ligne et le lien. Dans tout ce qu'Antoine lit, désigne un ticket par son titre, jamais par son seul numéro.
 
@@ -44,7 +44,7 @@ Ce qu'on a écarté de ce chantier, avec la raison.
 | --- | --- | --- |
 | Recherche | l'agent seul | Lire une doc, une API, un repo, pour établir un fait dont une décision dépend. Bloque toujours un ticket d'interrogatoire où l'on discute le résultat. |
 | Prototype | avec Antoine | Une maquette jetable pour trancher « à quoi ça ressemble » ou « comment ça se comporte ». |
-| Interrogatoire | avec Antoine | Le cas par défaut : une décision prise avec le skill `cadrage`. |
+| Interrogatoire | avec Antoine | Le cas par défaut : une décision prise avec le skill `scoping`. |
 | Tâche | l'un ou l'autre | Un geste manuel sans lequel on ne peut pas décider : créer un compte pour juger une API, obtenir un accès, regarder la forme des données. |
 
 Un ticket « avec Antoine » ne se résout que dans l'échange avec lui. L'agent ne répond jamais à sa place.
@@ -62,7 +62,7 @@ Ce qui sort du but du chantier va dans « Hors périmètre » et n'en revient qu
 
 ### Tracer la carte (une session)
 
-1. **Nommer la destination** avec `cadrage`. Elle fixe le périmètre, donc elle vient en premier.
+1. **Nommer la destination** avec `scoping`. Elle fixe le périmètre, donc elle vient en premier.
 2. **Balayer large** : un second tour de questions, en largeur cette fois, pour faire sortir les décisions ouvertes et les premiers pas possibles.
 3. **Créer la carte** : destination et notes remplies, « Décisions prises » vide, le flou noté dans « Pas encore précisé ».
 4. **Créer les tickets formulables maintenant**, puis poser les dépendances dans un second passage, une fois que les tickets existent.
@@ -81,4 +81,4 @@ Ne jamais résoudre plus d'une décision par session, sauf les recherches.
 
 ## Fin de la carte
 
-Plus de ticket ouvert, « Pas encore précisé » vide : la route est claire. Résume les décisions en une page et passe à `decoupage-en-features`.
+Plus de ticket ouvert, « Pas encore précisé » vide : la route est claire. Résume les décisions en une page et passe à `feature-breakdown`.
